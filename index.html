@@ -59,9 +59,15 @@
     border-bottom:1px solid var(--line);
   }
   .head-inner{height:var(--head);display:flex;align-items:center;justify-content:space-between;gap:32px;}
-  .brand{display:flex;align-items:baseline;gap:12px;white-space:nowrap;}
-  .brand-cn{font-size:14px;font-weight:500;letter-spacing:.1em;}
-  .brand:hover .brand-cn{text-decoration:underline;text-underline-offset:4px;}
+  .brand{display:flex;align-items:baseline;gap:12px;white-space:nowrap;min-width:0;max-width:100%;overflow:hidden;flex:1 1 auto;}
+  body.work-mode .brand{max-width:none;}
+  .brand-cn{font-size:14px;font-weight:500;letter-spacing:.1em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;}
+  .brand-next{
+    font-size:14px;font-weight:500;letter-spacing:.1em;white-space:nowrap;
+    min-width:0;max-width:44%;overflow:hidden;text-overflow:ellipsis;
+    text-align:right;flex:0 0 auto;
+  }
+  .brand:hover .brand-cn,.brand-next:hover{text-decoration:underline;text-underline-offset:4px;}
   .brand-back{display:none;}
   body.work-mode .brand-home{display:none;}
   body.work-mode .brand-back{display:inline;}
@@ -734,10 +740,11 @@
 
 <header class="site-head">
   <div class="wrap head-inner">
-    <a class="brand" href="#/home" aria-label="返回首页">
+    <a class="brand" id="brandPrev" href="#/home" aria-label="返回首页">
       <span class="brand-cn brand-home">山东大学 新闻传播学院 韩苇航</span>
-      <span class="brand-cn brand-back">← 回到首页</span>
+      <span class="brand-cn brand-back" id="brandPrevText">← 回到首页</span>
     </a>
+    <a class="brand-next" id="brandNext" href="#/home" hidden></a>
     <nav class="main-nav" aria-label="主导航" hidden>
       <a href="#/home" data-route="home">首页</a>
       <a href="#/research" data-route="research">研究</a>
@@ -767,7 +774,7 @@
 
       <ol class="works">
         <li>
-          <a class="work" href="#/work/paper">
+          <a class="work" href="#/work/paper" target="_blank" rel="noopener">
             <span class="w-num">01</span>
             <span class="w-main">
               <span class="w-kicker">研究项目</span>
@@ -780,7 +787,7 @@
           </a>
         </li>
         <li>
-          <a class="work" href="#/work/triple-helix">
+          <a class="work" href="#/work/triple-helix" target="_blank" rel="noopener">
             <span class="w-num">02</span>
             <span class="w-main">
               <span class="w-kicker">研究项目</span>
@@ -793,7 +800,7 @@
           </a>
         </li>
         <li>
-          <a class="work" href="#/work/haoshou">
+          <a class="work" href="#/work/haoshou" target="_blank" rel="noopener">
             <span class="w-num">03</span>
             <span class="w-main">
               <span class="w-kicker">社会服务</span>
@@ -806,7 +813,7 @@
           </a>
         </li>
         <li>
-          <a class="work" href="#/work/drug">
+          <a class="work" href="#/work/drug" target="_blank" rel="noopener">
             <span class="w-num">04</span>
             <span class="w-main">
               <span class="w-kicker">数据新闻</span>
@@ -819,7 +826,7 @@
           </a>
         </li>
         <li>
-          <a class="work" href="#/work/david-ip">
+          <a class="work" href="#/work/david-ip" target="_blank" rel="noopener">
             <span class="w-num">05</span>
             <span class="w-main">
               <span class="w-kicker">AI skill</span>
@@ -832,7 +839,7 @@
           </a>
         </li>
         <li>
-          <a class="work" href="#/work/shandalu">
+          <a class="work" href="#/work/shandalu" target="_blank" rel="noopener">
             <span class="w-num">06</span>
             <span class="w-main">
               <span class="w-kicker">文旅短视频</span>
@@ -845,7 +852,7 @@
           </a>
         </li>
         <li>
-          <a class="work" href="#/work/film">
+          <a class="work" href="#/work/film" target="_blank" rel="noopener">
             <span class="w-num">07</span>
             <span class="w-main">
               <span class="w-kicker">微电影</span>
@@ -858,7 +865,7 @@
           </a>
         </li>
         <li>
-          <a class="work" href="#/work/av">
+          <a class="work" href="#/work/av" target="_blank" rel="noopener">
             <span class="w-num">08</span>
             <span class="w-main">
               <span class="w-kicker">数据新闻</span>
@@ -871,7 +878,7 @@
           </a>
         </li>
         <li>
-          <a class="work" href="#/work/anima">
+          <a class="work" href="#/work/anima" target="_blank" rel="noopener">
             <span class="w-num">09</span>
             <span class="w-main">
               <span class="w-kicker">AI Skill</span>
@@ -1026,9 +1033,9 @@ and problematic outcomes</h1>
       <div class="work-desc">
         <p>此电影讲述了一位深陷迷茫的男大学生，偶遇“全能”AI助手，在其尚不足以通过图灵测试的建议和帮助下，逐渐成长、直面内心的故事。同时，这也是一个男大学生与他宝贵的哥们儿相遇相知，互相陪伴、成长，但一朝突然诀别，直至最后未能重逢的故事。</p>
         <p><br>省流版：建立在商业化AI模型之上的“准社会关系”，始终要受到商业逻辑和技术可供性的影响，<b>无法成为人的“救世主”。</b>但即便如此，这种“准社会关系”也<b>并非绝无在某人记忆中熠熠生辉的可能性。</b></p>
-        <p><br>·本人为此电影的导演<b>、</b>并列第一编剧、并列第一剪辑（全片精剪＋配乐）、第三摄影、第六主演。</p>
-        <p>·此电影体现了本人较为优秀的剪辑（PR、AU）功底，以及<b>本人尚可的音乐品味。</b></p>
-        <p>·此电影在山东大学新闻传播学院朱秀清教授主讲的专业必修课《全媒体制作基础》课程中<b>代代流传，启发着大量新传学子。</b></p>
+        <p><br>· 本人为此电影的导演<b>、</b>并列第一编剧、并列第一剪辑（全片精剪＋配乐）、第三摄影、第六主演。</p>
+        <p>· 此电影体现了本人较为优秀的剪辑（PR、AU）功底，以及<b>本人尚可的音乐品味。</b></p>
+        <p>· 此电影在山东大学新闻传播学院朱秀清教授主讲的专业必修课《全媒体制作基础》课程中<b>代代流传，启发着大量新传学子。</b></p>
       </div>
       <div class="film-layout">
         <figure class="film-poster">
@@ -1241,6 +1248,9 @@ and problematic outcomes</h1>
 
   var main = document.getElementById('main');
   var toolHome = document.getElementById('toolHome');
+  var brandPrev = document.getElementById('brandPrev');
+  var brandNext = document.getElementById('brandNext');
+  var brandPrevText = document.getElementById('brandPrevText');
   var toTop = document.getElementById('toTop');
   var panel = document.getElementById('typePanel');
   var panelList = document.getElementById('tpList');
@@ -1551,6 +1561,70 @@ and problematic outcomes</h1>
     return 'home';
   }
 
+  var WORK_HASH = {
+    workPaper: '#/work/paper',
+    workTriple: '#/work/triple-helix',
+    workHaoshou: '#/work/haoshou',
+    workDrug: '#/work/drug',
+    workDavid: '#/work/david-ip',
+    workVideo: '#/work/shandalu',
+    workFilm: '#/work/film',
+    workAv: '#/work/av',
+    workAnima: '#/work/anima'
+  };
+
+  function workNav(route) {
+    var hash = WORK_HASH[route];
+    if (!hash) return null;
+    var list = homeWorksList();
+    if (!list) return null;
+    var items = [];
+    Array.prototype.forEach.call(list.children, function (li) {
+      var link = li.querySelector('a.work');
+      var title = li.querySelector('.w-title');
+      if (!link) return;
+      items.push({
+        href: link.getAttribute('href'),
+        title: (title ? title.textContent : '').replace(/\s+/g, ' ').trim()
+      });
+    });
+    var index = -1;
+    items.forEach(function (item, i) { if (item.href === hash) index = i; });
+    if (index < 0) return null;
+    return {
+      prev: index > 0 ? items[index - 1] : null,
+      next: index < items.length - 1 ? items[index + 1] : null
+    };
+  }
+
+  function updateWorkNav(route) {
+    if (!brandPrev || !brandNext) return;
+    brandNext.hidden = true;
+    if (route === 'home') {
+      brandPrev.hidden = false;
+      brandPrev.href = '#/home';
+      brandPrev.setAttribute('aria-label', '返回首页');
+      if (brandPrevText) brandPrevText.textContent = '← 回到首页';
+      return;
+    }
+    var nav = workNav(route);
+    if (!nav) { brandPrev.hidden = true; return; }
+    if (nav.prev) {
+      brandPrev.hidden = false;
+      brandPrev.href = nav.prev.href;
+      brandPrev.setAttribute('aria-label', '上一条：' + nav.prev.title);
+      if (brandPrevText) brandPrevText.textContent = '← ' + nav.prev.title;
+    } else {
+      brandPrev.hidden = true;
+    }
+    if (nav.next) {
+      brandNext.hidden = false;
+      brandNext.href = nav.next.href;
+      brandNext.textContent = nav.next.title + ' →';
+      brandNext.setAttribute('aria-label', '下一条：' + nav.next.title);
+    }
+  }
+
   function render(route) {
     var target = views[route] || views.home;
     Object.keys(views).forEach(function (key) {
@@ -1570,6 +1644,7 @@ and problematic outcomes</h1>
     currentPage = route;
     delete draft[route];
     document.body.classList.toggle('work-mode', route !== 'home');
+    updateWorkNav(route);
     document.title = PAGE_TITLE;
     if (toolHome) toolHome.hidden = route === 'home';
 
