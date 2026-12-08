@@ -890,6 +890,19 @@
             <span class="w-thumb" aria-hidden="true"><img src="assets/home-thumbs/home-thumb-anima.jpg" alt=""></span>
           </a>
         </li>
+        <li>
+          <a class="work" href="#/work/dragon-review" target="_blank" rel="noopener">
+            <span class="w-num">10</span>
+            <span class="w-main">
+              <span class="w-kicker">游戏鉴赏</span>
+              <span class="w-title">(游戏鉴赏文稿) 如果放弃 [龙之信条2] ，你将错过的是.....</span>
+              <span class="w-sub">《龙之信条2》游戏鉴赏文稿</span>
+            </span>
+            <span class="w-meta" aria-hidden="true"></span>
+            <span class="w-arrow" aria-hidden="true">↗</span>
+            <span class="w-thumb" aria-hidden="true"><img src="assets/home-thumbs/home-thumb-dragon.jpg" alt=""></span>
+          </a>
+        </li>
       </ol>
     </section>
 
@@ -1126,6 +1139,24 @@ and problematic outcomes</h1>
         <figure class="anima-frame"><img src="assets/anima-examples/anima18.jpg" alt="Anima 例图 18" loading="lazy" class="landscape"></figure>
       </div>
     </section>
+
+    <!-- ================= 游戏鉴赏：龙之信条2 ================= -->
+    <section class="view work-view paper-view" id="view-work-dragon" data-view="workDragon" hidden>
+      <h1 class="work-title">(游戏鉴赏文稿) 如果放弃 [龙之信条2] ，你将错过的是.....</h1>
+      <p class="work-sub">《龙之信条2》游戏鉴赏文稿</p>
+      <div class="work-desc">
+        <p>· 本人热爱《龙之信条2》，因此撰文安利。</p>
+        <p>· 本文拆解、详述了《龙之信条2》的游玩体验，与其独具特色的围绕“追随者”的系统设计</p>
+        <p>· 本文体现了本人在文字表达中玩网络梗的能力，包括新三国、怪猎、EVA、各种独游梗等</p>
+      </div>
+      <div class="paper-pdf">
+        <div class="pdf-head" data-skip-text>
+          <span>文稿全文</span>
+          <span><a href="assets/dragon-dogma-review.pdf" target="_blank" rel="noopener">在新窗口打开</a> · <a href="assets/dragon-dogma-review.pdf" download>下载 PDF</a></span>
+        </div>
+        <iframe data-src="assets/dragon-dogma-review.pdf#view=FitH" title="《龙之信条2》游戏鉴赏文稿 PDF" loading="lazy"></iframe>
+      </div>
+    </section>
   </div>
 </main>
 
@@ -1175,8 +1206,8 @@ and problematic outcomes</h1>
   var STORAGE_KEY = 'portfolio-font-sizes-v1';
   var TEXT_STORAGE_KEY = 'portfolio-text-overrides-v4';
   var ORDER_STORAGE_KEY = 'portfolio-work-order-v2';
-  var PAGE_LABELS = { home: '首页', work: '作品页', workPaper: '论文', workTriple: 'Triple Helix', workDrug: '药品集采', workAv: '无人驾驶', workHaoshou: '教老人玩手机', workFilm: '你的域名', workVideo: '和山小路', workDavid: 'David IP', workAnima: 'Anima' };
-  var PAGES = ['home', 'work', 'workPaper', 'workTriple', 'workDrug', 'workAv', 'workHaoshou', 'workFilm', 'workVideo', 'workDavid', 'workAnima'];
+  var PAGE_LABELS = { home: '首页', work: '作品页', workPaper: '论文', workTriple: 'Triple Helix', workDrug: '药品集采', workAv: '无人驾驶', workHaoshou: '教老人玩手机', workFilm: '你的域名', workVideo: '和山小路', workDavid: 'David IP', workAnima: 'Anima', workDragon: '龙之信条2' };
+  var PAGES = ['home', 'work', 'workPaper', 'workTriple', 'workDrug', 'workAv', 'workHaoshou', 'workFilm', 'workVideo', 'workDavid', 'workAnima', 'workDragon'];
   var TYPES = {
     home: [
       { key: 'lede', name: '欢迎语', sel: '.lede' },
@@ -1235,6 +1266,11 @@ and problematic outcomes</h1>
       { key: 'workDesc', name: '作品说明', sel: '.work-desc p' }
     ],
     workAnima: [
+      { key: 'workTitle', name: '作品大标题', sel: '.work-title' },
+      { key: 'workSub', name: '作品副标题', sel: '.work-sub' },
+      { key: 'workDesc', name: '作品说明', sel: '.work-desc p' }
+    ],
+    workDragon: [
       { key: 'workTitle', name: '作品大标题', sel: '.work-title' },
       { key: 'workSub', name: '作品副标题', sel: '.work-sub' },
       { key: 'workDesc', name: '作品说明', sel: '.work-desc p' }
@@ -1557,6 +1593,7 @@ and problematic outcomes</h1>
     if (h === 'work/david-ip') return 'workDavid';
     if (h === 'work/anima') return 'workAnima';
     if (h === 'work/haoshou') return 'workHaoshou';
+    if (h === 'work/dragon-review') return 'workDragon';
     if (h === 'work') return 'work';
     return 'home';
   }
@@ -1570,7 +1607,8 @@ and problematic outcomes</h1>
     workVideo: '#/work/shandalu',
     workFilm: '#/work/film',
     workAv: '#/work/av',
-    workAnima: '#/work/anima'
+    workAnima: '#/work/anima',
+    workDragon: '#/work/dragon-review'
   };
 
   function workNav(route) {
