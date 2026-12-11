@@ -486,6 +486,30 @@
     border:1px solid var(--line);background:#fff;
   }
 
+  /* ---------- interview page ---------- */
+  .interview-view .work-title{
+    font-size:clamp(20px,2.1vw,26.5px);line-height:1.16;letter-spacing:-.01em;
+  }
+  .interview-video{margin-top:clamp(28px,4.5vw,44px);}
+  .interview-body{
+    margin-top:clamp(34px,5vw,52px);padding-top:20px;border-top:1px solid var(--line);
+  }
+  .interview-gallery{
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:clamp(14px,2.4vw,22px);margin-top:clamp(26px,4vw,40px);align-items:start;
+  }
+  .interview-gallery figure{margin:0;}
+  .interview-gallery img{
+    display:block;width:100%;height:auto;border:1px solid var(--line);background:#fff;
+  }
+  .interview-gallery .tall img{
+    width:auto;max-width:100%;max-height:min(640px,70vh);margin-inline:auto;
+  }
+  .interview-gallery figure.wide{grid-column:1 / -1;}
+  .preview-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;}
+  .preview-strip img{display:block;width:100%;height:auto;border:1px solid var(--line);}
+  .interview-cap{margin-top:8px;font-size:12px;line-height:1.65;letter-spacing:.04em;}
+
   /* ---------- data news embeds ---------- */
   .embed-16x9{
     position:relative;width:100%;aspect-ratio:16/9;background:#000;
@@ -614,6 +638,8 @@
     .gallery-photos{grid-template-columns:1fr;gap:24px;}
     .gallery-poster{max-width:300px;}
     .model-grid{grid-template-columns:1fr;}
+    .interview-gallery{grid-template-columns:minmax(0,1fr);}
+    .interview-view .work-title{font-size:clamp(18px,6.5vw,26.5px);}
     .paper-view .work-title{font-size:clamp(18px,6.5vw,26.5px);}
     .triple-view .work-title{font-size:clamp(17px,6vw,26.5px);}
     .film-layout,.video-layout{grid-template-columns:1fr;}
@@ -800,8 +826,21 @@
           </a>
         </li>
 <li>
-          <a class="work" href="#/work/david-ip" target="_blank" rel="noopener">
+          <a class="work" href="#/work/interview" target="_blank" rel="noopener">
             <span class="w-num">03</span>
+            <span class="w-main">
+              <span class="w-kicker">深度访谈</span>
+              <span class="w-title">青年访谈：我们如何看待电子游戏</span>
+              <span class="w-sub">向非游戏玩家阐述——我们为何喜爱游戏</span>
+            </span>
+            <span class="w-meta" aria-hidden="true"></span>
+            <span class="w-arrow" aria-hidden="true">↗</span>
+            <span class="w-thumb" aria-hidden="true"><img src="assets/home-thumbs/home-thumb-interview.jpg" alt=""></span>
+          </a>
+        </li>
+<li>
+          <a class="work" href="#/work/david-ip" target="_blank" rel="noopener">
+            <span class="w-num">04</span>
             <span class="w-main">
               <span class="w-kicker">AI skill</span>
               <span class="w-title">david-ip-production</span>
@@ -814,7 +853,7 @@
         </li>
 <li>
           <a class="work" href="#/work/triple-helix" target="_blank" rel="noopener">
-            <span class="w-num">04</span>
+            <span class="w-num">05</span>
             <span class="w-main">
               <span class="w-kicker">研究项目</span>
               <span class="w-title">Triple Helix Synergy Model in China’s new technology diplomacy: Perspectives from AI startups</span>
@@ -827,7 +866,7 @@
         </li>
 <li>
           <a class="work" href="#/work/anima" target="_blank" rel="noopener">
-            <span class="w-num">05</span>
+            <span class="w-num">06</span>
             <span class="w-main">
               <span class="w-kicker">AI Skill</span>
               <span class="w-title">anima-oneclick</span>
@@ -840,7 +879,7 @@
         </li>
 <li>
           <a class="work" href="#/work/shandalu" target="_blank" rel="noopener">
-            <span class="w-num">06</span>
+            <span class="w-num">07</span>
             <span class="w-main">
               <span class="w-kicker">文旅短视频</span>
               <span class="w-title">和山小路一起逛游山大路吧！</span>
@@ -853,7 +892,7 @@
         </li>
 <li>
           <a class="work" href="#/work/film" target="_blank" rel="noopener">
-            <span class="w-num">07</span>
+            <span class="w-num">08</span>
             <span class="w-main">
               <span class="w-kicker">微电影</span>
               <span class="w-title">你的域名</span>
@@ -866,7 +905,7 @@
         </li>
 <li>
           <a class="work" href="#/work/haoshou" target="_blank" rel="noopener">
-            <span class="w-num">08</span>
+            <span class="w-num">09</span>
             <span class="w-main">
               <span class="w-kicker">社会服务</span>
               <span class="w-title">“皓首新知”</span>
@@ -879,7 +918,7 @@
         </li>
 <li>
           <a class="work" href="#/work/drug" target="_blank" rel="noopener">
-            <span class="w-num">09</span>
+            <span class="w-num">10</span>
             <span class="w-main">
               <span class="w-kicker">数据新闻</span>
               <span class="w-title">相交“灵魂砍价”背后的药品集采</span>
@@ -892,7 +931,7 @@
         </li>
 <li>
           <a class="work" href="#/work/av" target="_blank" rel="noopener">
-            <span class="w-num">10</span>
+            <span class="w-num">11</span>
             <span class="w-main">
               <span class="w-kicker">数据新闻</span>
               <span class="w-title">五分钟，看懂无人驾驶背后的智慧交通</span>
@@ -1158,6 +1197,38 @@ and problematic outcomes</h1>
         <iframe data-src="assets/dragon-dogma-review.pdf#view=FitH" title="《龙之信条2》游戏鉴赏文稿 PDF" loading="lazy"></iframe>
       </div>
     </section>
+
+    <!-- ================= 深度访谈：青年访谈 ================= -->
+    <section class="view work-view interview-view" id="view-work-interview" data-view="workInterview" hidden>
+      <h1 class="work-title">青年访谈：我们如何看待电子游戏</h1>
+      <p class="work-sub">向非游戏玩家阐述——我们为何喜爱游戏</p>
+      <div class="embed-16x9 interview-video">
+        <iframe data-src="https://www.acfun.cn/player/ac49054342" title="青年访谈：我们如何看待电子游戏（AcFun）" allowfullscreen allow="autoplay; fullscreen; encrypted-media" loading="lazy"></iframe>
+      </div>
+      <div class="work-desc interview-body">
+        <p>· 本作品为一档面向中国 Z 世代青年玩家的访谈节目《梦中的西西弗斯：关于我们如何看待电子游戏》的预热方案，包含海报、微信朋友圈与微信公众号推文三条路径。</p>
+        <p>· 受众定位：主要受众是对游戏、梗文化有了解的 Z 世代青年群体——以求在爱好者圈子内形成共振，长效维持该系列节目的采访源，同时增进爱好者群体的交流、讨论、思考；次要受众是非游戏玩家青年群体，可能因为趣味性和对相关内容的听闻而受吸引，是“破圈”的重要依靠；以及非青年群体，可能因为对“青少年使用电子游戏”这一议题而受吸引。</p>
+        <p>· 海报：①化用时兴的“无敌少侠-无敌战争”文化模因，吸引 Z 世代，这个梗现被用于传递某种“群贤毕至，少长咸集”的感觉；②填入每位嘉宾/玩家的 AI 形象，及他们在访谈中所提到的最喜爱的游戏角色，服务于主旨，同时借助著名游戏角色来增加讨论度；③风格剑走偏锋、不同寻常，通过这种“抽象”“梗”感来吸引“看乐子”心理的受众。</p>
+        <p>· 微信朋友圈：将海报及配文发至导演朋友圈，意在通过朋友圈受众对访谈嘉宾形象的熟悉来激起兴趣、增加讨论度。配文 A（不正经路径）：“快来认认都是谁~猜对有奖励哦~”；配文 B（正经路径）：以“无敌战争”的戏谑包装开场，密集玩梗后转入节目正式介绍、节目动机与第一期问题。</p>
+        <p>· 微信公众号推文：发布海报图片和“正经路径”推文，并发起投票“你认为哪位角色能活到最后！”，呼应“无敌战争”，以类似“引战”的方式激发爱好者讨论。</p>
+        <p>· 节目动机：要评价一种事物，先要对该事物有充足的了解。着眼受众应知而未知，以信息服务弥补认知缺口，是新传人应有的职业动机。了解更多有关电子游戏及电子游戏使用的事，首先是我们——游戏玩家的欲望，也可能为一般大众提供某种此前未曾了解的想法或观念。</p>
+        <p>· 第一期问题：一、在童年时代，你如何接触到电子游戏？二、除了单纯的“乐趣”之外，电子游戏曾给你带来什么？三、在电子游戏中亲手做出暴力、非伦理行为，你有什么感觉？四、你是否曾发现电子游戏中，存在某种潜在的道德倡议？五、如果有完全理想、自由、快乐的虚拟世界，你会怎么做？</p>
+        <p>· 合作联系：3165781091@qq.com；推文发布于 <a href="https://mp.weixin.qq.com/s/wKaq3ewBRG1Amf5J5RGYMg" target="_blank" rel="noopener">mp.weixin.qq.com/s/wKaq3ewBRG1Amf5J5RGYMg</a>。</p>
+      </div>
+      <div class="interview-gallery">
+        <figure><img src="assets/interview/poster.jpg" alt="节目海报" loading="lazy"><figcaption class="interview-cap">节目海报</figcaption></figure>
+        <figure><img src="assets/interview/meme.jpg" alt="“无敌少侠-无敌战争”原梗" loading="lazy"><figcaption class="interview-cap">化用的“无敌少侠-无敌战争”原梗</figcaption></figure>
+        <figure><img src="assets/interview/poll.jpg" alt="公众号推文中的投票" loading="lazy"><figcaption class="interview-cap">公众号推文中的投票</figcaption></figure>
+        <figure class="wide">
+          <div class="preview-strip">
+            <img src="assets/interview/article-1.jpg" alt="公众号推文预览（一）" loading="lazy">
+            <img src="assets/interview/article-2.jpg" alt="公众号推文预览（二）" loading="lazy">
+            <img src="assets/interview/article-3.jpg" alt="公众号推文预览（三）" loading="lazy">
+          </div>
+          <figcaption class="interview-cap">公众号推文预览（按上、中、下拼接）</figcaption>
+        </figure>
+      </div>
+    </section>
   </div>
 </main>
 
@@ -1207,8 +1278,8 @@ and problematic outcomes</h1>
   var STORAGE_KEY = 'portfolio-font-sizes-v1';
   var TEXT_STORAGE_KEY = 'portfolio-text-overrides-v4';
   var ORDER_STORAGE_KEY = 'portfolio-work-order-v3';
-  var PAGE_LABELS = { home: '首页', work: '作品页', workPaper: '论文', workTriple: 'Triple Helix', workDrug: '药品集采', workAv: '无人驾驶', workHaoshou: '教老人玩手机', workFilm: '你的域名', workVideo: '和山小路', workDavid: 'David IP', workAnima: 'Anima', workDragon: '龙之信条2' };
-  var PAGES = ['home', 'work', 'workPaper', 'workTriple', 'workDrug', 'workAv', 'workHaoshou', 'workFilm', 'workVideo', 'workDavid', 'workAnima', 'workDragon'];
+  var PAGE_LABELS = { home: '首页', work: '作品页', workPaper: '论文', workTriple: 'Triple Helix', workDrug: '药品集采', workAv: '无人驾驶', workHaoshou: '教老人玩手机', workFilm: '你的域名', workVideo: '和山小路', workDavid: 'David IP', workAnima: 'Anima', workDragon: '龙之信条2', workInterview: '青年访谈' };
+  var PAGES = ['home', 'work', 'workPaper', 'workTriple', 'workDrug', 'workAv', 'workHaoshou', 'workFilm', 'workVideo', 'workDavid', 'workAnima', 'workDragon', 'workInterview'];
   var TYPES = {
     home: [
       { key: 'lede', name: '欢迎语', sel: '.lede' },
@@ -1275,6 +1346,12 @@ and problematic outcomes</h1>
       { key: 'workTitle', name: '作品大标题', sel: '.work-title' },
       { key: 'workSub', name: '作品副标题', sel: '.work-sub' },
       { key: 'workDesc', name: '作品说明', sel: '.work-desc p' }
+    ],
+    workInterview: [
+      { key: 'workTitle', name: '作品大标题', sel: '.work-title' },
+      { key: 'workSub', name: '作品副标题', sel: '.work-sub' },
+      { key: 'workDesc', name: '作品说明', sel: '.work-desc p' },
+      { key: 'galleryCap', name: '图片说明', sel: '.interview-cap' }
     ]
   };
 
@@ -1595,6 +1672,7 @@ and problematic outcomes</h1>
     if (h === 'work/anima') return 'workAnima';
     if (h === 'work/haoshou') return 'workHaoshou';
     if (h === 'work/dragon-review') return 'workDragon';
+    if (h === 'work/interview') return 'workInterview';
     if (h === 'work') return 'work';
     return 'home';
   }
@@ -1609,7 +1687,8 @@ and problematic outcomes</h1>
     workFilm: '#/work/film',
     workAv: '#/work/av',
     workAnima: '#/work/anima',
-    workDragon: '#/work/dragon-review'
+    workDragon: '#/work/dragon-review',
+    workInterview: '#/work/interview'
   };
 
   function workNav(route) {
